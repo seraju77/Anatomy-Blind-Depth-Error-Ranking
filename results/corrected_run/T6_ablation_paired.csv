@@ -1,0 +1,36 @@
+data,component,n_seq,diff,ci_low,ci_high,rank_biserial,frac_positive,p
+T3,geometry,15,0.02953,0.0233,0.03568,1.0,1.0,6e-05
+T3,stimulus,15,0.04647,0.03954,0.05409,1.0,1.0,6e-05
+T3,photometric,15,0.04599,0.04042,0.05269,1.0,1.0,6e-05
+T3,augmentation,15,-0.00872,-0.01059,-0.00675,-1.0,0.0,6e-05
+T3,image added,15,-0.01434,-0.01737,-0.01153,-1.0,0.0,6e-05
+Unity colon,geometry,20,-0.00551,-0.01148,0.00072,-0.38095,0.45,0.14291
+Unity colon,stimulus,20,0.05922,0.04067,0.07966,1.0,1.0,0.0
+Unity colon,photometric,20,0.06223,0.03708,0.08624,0.82857,0.85,0.00048
+Unity colon,augmentation,20,0.00844,0.00529,0.01186,0.93333,0.95,4e-05
+Unity colon,image added,20,0.03261,0.02208,0.04319,0.94286,0.95,3e-05
+Unity small int.,geometry,20,-0.00088,-0.01092,0.01019,-0.13333,0.4,0.62151
+Unity small int.,stimulus,20,0.04303,0.02289,0.06435,0.8381,0.9,0.00039
+Unity small int.,photometric,20,0.02556,0.01322,0.03753,0.7619,0.8,0.00169
+Unity small int.,augmentation,20,0.00482,-0.00034,0.00982,0.44762,0.7,0.08255
+Unity small int.,image added,20,0.00533,-0.00755,0.01804,0.2381,0.6,0.36828
+Unity stomach,geometry,20,0.00969,-0.01787,0.03904,0.06667,0.5,0.81236
+Unity stomach,stimulus,20,0.07169,0.04683,0.09651,0.90476,0.8,8e-05
+Unity stomach,photometric,20,0.03099,-0.01031,0.0737,0.32381,0.65,0.21617
+Unity stomach,augmentation,20,0.01157,0.00465,0.01866,0.69524,0.85,0.00486
+Unity stomach,image added,20,-0.02597,-0.04765,-0.00566,-0.55238,0.3,0.02958
+SimCol II,geometry,15,-0.0001,-0.00294,0.00263,-0.05,0.4,0.89038
+SimCol II,stimulus,15,0.04513,0.04037,0.05073,1.0,1.0,6e-05
+SimCol II,photometric,15,0.04847,0.04561,0.05146,1.0,1.0,6e-05
+SimCol II,augmentation,15,0.00055,-0.00097,0.00216,0.11667,0.53333,0.71973
+SimCol II,image added,15,-0.00723,-0.00883,-0.00537,-0.98333,0.06667,0.00012
+SimCol III,geometry,3,0.01039,0.00702,0.0127,1.0,1.0,0.25
+SimCol III,stimulus,3,0.03415,0.03141,0.03897,1.0,1.0,0.25
+SimCol III,photometric,3,0.05091,0.04753,0.0565,1.0,1.0,0.25
+SimCol III,augmentation,3,0.01281,0.0099,0.01606,1.0,1.0,0.25
+SimCol III,image added,3,-0.01028,-0.015,-0.00522,-1.0,0.0,0.25
+SimCol II+III,geometry,18,0.00165,-0.00133,0.00455,0.23977,0.5,0.39274
+SimCol II+III,stimulus,18,0.0433,0.03893,0.0484,1.0,1.0,1e-05
+SimCol II+III,photometric,18,0.04888,0.04642,0.05153,1.0,1.0,1e-05
+SimCol II+III,augmentation,18,0.00259,0.00023,0.00524,0.38012,0.61111,0.16735
+SimCol II+III,image added,18,-0.00774,-0.00942,-0.00594,-0.9883,0.05556,2e-05

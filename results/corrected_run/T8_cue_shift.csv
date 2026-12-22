@@ -1,0 +1,61 @@
+cue,data,standardised_mean_difference,KS_distance,correlation_T3,correlation_here,sign_flip
+depth gradient,Unity colon,0.0096,0.1002,-0.0987,0.0197,False
+depth gradient,Unity small int.,-0.0432,0.04,-0.0987,0.0938,True
+depth gradient,Unity stomach,-0.0163,0.038,-0.0987,0.1542,True
+depth gradient,SimCol II,-0.118,0.1368,-0.0987,-0.0637,False
+depth gradient,SimCol III,-0.1176,0.1472,-0.0987,-0.0187,False
+local relief,Unity colon,0.0619,0.0798,-0.113,-0.0688,False
+local relief,Unity small int.,0.1184,0.1584,-0.113,-0.0778,False
+local relief,Unity stomach,0.1097,0.2048,-0.113,-0.0573,False
+local relief,SimCol II,0.0156,0.1138,-0.113,-0.1212,False
+local relief,SimCol III,0.0099,0.0902,-0.113,-0.0965,False
+incidence cosine,Unity colon,-0.0554,0.0518,-0.0102,-0.1824,False
+incidence cosine,Unity small int.,-0.0369,0.0382,-0.0102,-0.2266,False
+incidence cosine,Unity stomach,-0.1412,0.0926,-0.0102,-0.1969,False
+incidence cosine,SimCol II,0.1558,0.0764,-0.0102,-0.1236,False
+incidence cosine,SimCol III,0.1859,0.0898,-0.0102,-0.0914,False
+normal variation,Unity colon,-0.2341,0.1266,0.0421,0.1413,False
+normal variation,Unity small int.,-0.3473,0.1852,0.0421,0.1519,False
+normal variation,Unity stomach,-0.4425,0.2414,0.0421,0.1231,False
+normal variation,SimCol II,-0.2775,0.2554,0.0421,0.1146,False
+normal variation,SimCol III,-0.2105,0.1582,0.0421,0.041,False
+stimulus x,Unity colon,-0.1494,0.0444,-0.0928,-0.0516,False
+stimulus x,Unity small int.,-0.065,0.0624,-0.0928,-0.0352,False
+stimulus x,Unity stomach,0.0034,0.0998,-0.0928,0.002,False
+stimulus x,SimCol II,-0.0667,0.0452,-0.0928,-0.1526,False
+stimulus x,SimCol III,-0.0986,0.0426,-0.0928,-0.0875,False
+stimulus y,Unity colon,-0.0413,0.0208,-0.0988,-0.0374,False
+stimulus y,Unity small int.,0.0629,0.0744,-0.0988,-0.0632,False
+stimulus y,Unity stomach,0.1489,0.1014,-0.0988,-0.1281,False
+stimulus y,SimCol II,0.0312,0.0454,-0.0988,-0.1393,False
+stimulus y,SimCol III,-0.0249,0.0162,-0.0988,-0.0687,False
+stimulus z,Unity colon,0.0024,0.0642,-0.1183,-0.1557,False
+stimulus z,Unity small int.,-0.0507,0.0472,-0.1183,-0.1623,False
+stimulus z,Unity stomach,-0.0027,0.0588,-0.1183,-0.0934,False
+stimulus z,SimCol II,-0.02,0.015,-0.1183,-0.1229,False
+stimulus z,SimCol III,-0.0392,0.0314,-0.1183,-0.0652,False
+shading residual,Unity colon,0.1219,0.1332,0.0242,-0.1436,False
+shading residual,Unity small int.,-0.0431,0.079,0.0242,0.0567,False
+shading residual,Unity stomach,0.1822,0.1236,0.0242,-0.0731,False
+shading residual,SimCol II,0.1325,0.1284,0.0242,0.0047,False
+shading residual,SimCol III,0.1811,0.1466,0.0242,0.0265,False
+residual detail,Unity colon,0.1498,0.1496,-0.0235,0.0218,False
+residual detail,Unity small int.,0.111,0.1472,-0.0235,0.0271,False
+residual detail,Unity stomach,0.14,0.1012,-0.0235,0.0422,False
+residual detail,SimCol II,-0.0177,0.0516,-0.0235,-0.0137,False
+residual detail,SimCol III,-0.0077,0.0318,-0.0235,0.0019,False
+local contrast,Unity colon,0.3513,0.2952,-0.0013,0.1807,False
+local contrast,Unity small int.,-0.1385,0.1208,-0.0013,0.2436,False
+local contrast,Unity stomach,0.053,0.0858,-0.0013,0.1412,False
+local contrast,SimCol II,-0.1107,0.105,-0.0013,0.0694,False
+local contrast,SimCol III,-0.0058,0.2176,-0.0013,0.0055,False
+saturated,Unity colon,-0.4598,0.0918,-0.0599,0.0001,False
+saturated,Unity small int.,-0.4464,0.0888,-0.0599,-0.0035,False
+saturated,Unity stomach,-0.4587,0.0916,-0.0599,0.0006,False
+saturated,SimCol II,-0.4126,0.0848,-0.0599,-0.009,False
+saturated,SimCol III,-0.4505,0.0902,-0.0599,0.0028,False
+dark,Unity colon,0.1493,0.0118,0.0,0.0857,False
+dark,Unity small int.,0.036,0.0004,0.0,0.0088,False
+dark,Unity stomach,0.1548,0.0116,0.0,0.0735,False
+dark,SimCol II,0.0,0.0,0.0,0.0,False
+dark,SimCol III,0.0,0.0,0.0,0.0,False

@@ -1,0 +1,12 @@
+model,constant_inputs,smallest_training_sd
+Local cues rf5,dark,9.999999747378752e-05
+Image-only head,none,0.1849873661994934
+Image-only local head,none,0.1849873661994934
+Flip TTA head,none,0.1849873661994934
+Appearance TTA head,none,0.11856432259082794
+Cue head (context),dark,9.999999747378752e-05
+no geometry cues,dark,9.999999747378752e-05
+no stimulus cues,dark,9.999999747378752e-05
+no photometric cues,none,0.07249999046325684
+cues + image,dark,9.999999747378752e-05
+no augmentation,dark,9.999999747378752e-05

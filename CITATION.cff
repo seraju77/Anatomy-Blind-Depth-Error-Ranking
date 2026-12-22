@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below. The manuscript is under review."
+title: "Predicting where a frozen monocular depth foundation model fails in endoscopy: pixel-wise error ranking from anatomy-blind geometry and lighting cues"
+type: software
+authors:
+  - family-names: Nabi
+    given-names: Md Serajun
+    orcid: "https://orcid.org/0009-0000-5729-7640"
+  - family-names: Al Qwaid
+    given-names: Marran
+  - family-names: Karim
+    given-names: Hezerul Bin Abdul
+version: 1.0.0
+date-released: 2026-12-22
+license: MIT
+repository-code: "https://github.com/seraju77/anatomy-blind-depth-error-ranking"
+keywords: [endoscopy, monocular depth, uncertainty, error prediction, depth foundation model, medical imaging]

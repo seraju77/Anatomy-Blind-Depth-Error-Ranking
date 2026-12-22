@@ -1,0 +1,7 @@
+data,mean_depth_error,spearman_depth_error_vs_cue_penalty,p
+T3,0.2035,0.5679,0.0272
+Unity colon,0.2064,0.3233,0.1644
+Unity small int.,0.2347,0.0451,0.8502
+Unity stomach,0.2512,-0.0376,0.875
+SimCol II,0.1425,-0.2071,0.4588
+SimCol III,0.1379,,

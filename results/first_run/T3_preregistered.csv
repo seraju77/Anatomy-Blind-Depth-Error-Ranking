@@ -1,0 +1,15 @@
+hypothesis,method,data,n_seq,diff,ci_low,ci_high,rank_biserial,frac_positive,p,verdict,p_holm
+H1,Cue head (context),SimCol II+III,18,-0.09542,-0.10139,-0.08938,-1.0,0.0,1e-05,refuted,2e-05
+(context),Cue head (context),SimCol II,15,-0.09333,-0.10007,-0.08689,-1.0,0.0,6e-05,-,
+(context),Cue head (context),SimCol III,3,-0.10586,-0.11267,-0.09344,-1.0,0.0,0.25,-,
+(context),Cue head (context),T3,15,-0.13448,-0.14396,-0.12493,-1.0,0.0,6e-05,-,
+(context),Cue head (context),Unity colon,20,0.10334,0.0773,0.13046,1.0,1.0,0.0,-,
+(context),Cue head (context),Unity small int.,20,0.12207,0.0946,0.14896,0.99048,0.95,0.0,-,
+(context),Cue head (context),Unity stomach,20,0.09214,0.06019,0.13142,1.0,1.0,0.0,-,
+H2,Local cues rf5,SimCol II+III,18,-0.05152,-0.05658,-0.04701,-1.0,0.0,1e-05,refuted,2e-05
+(context),Local cues rf5,SimCol II,15,-0.05343,-0.05881,-0.04835,-1.0,0.0,6e-05,-,
+(context),Local cues rf5,SimCol III,3,-0.04196,-0.04607,-0.03897,-1.0,0.0,0.25,-,
+(context),Local cues rf5,T3,15,-0.04745,-0.05636,-0.03842,-1.0,0.0,6e-05,-,
+(context),Local cues rf5,Unity colon,20,0.13213,0.10232,0.16362,0.99048,0.95,0.0,-,
+(context),Local cues rf5,Unity small int.,20,0.10055,0.08389,0.11873,1.0,1.0,0.0,-,
+(context),Local cues rf5,Unity stomach,20,0.10338,0.05765,0.14992,0.8381,0.85,0.00039,-,

@@ -1,0 +1,12 @@
+method,parameters,head_ms_per_image,depth_passes
+Local cues rf5,28417,0.5425,1
+Image-only head,38433,0.9316,1
+Image-only local head,24961,0.3918,1
+Flip TTA head,39009,0.9479,2
+Appearance TTA head,40161,0.9721,5
+Cue head (context),40737,0.9854,1
+no geometry cues,26689,0.4271,1
+no stimulus cues,27121,0.4603,1
+no photometric cues,26257,0.4359,1
+cues + image,30145,0.5223,1
+no augmentation,28417,0.4843,1

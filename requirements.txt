@@ -1,0 +1,7 @@
+torch>=2.0
+numpy>=1.24
+scipy>=1.10
+pandas>=2.0
+matplotlib>=3.7
+pillow>=9.5
+transformers>=4.40   # only for examples/score_one_frame.py (Depth Anything V2 Small)

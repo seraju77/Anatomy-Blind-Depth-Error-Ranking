@@ -1,0 +1,1 @@
+Thu Dec 17 05:04:17 2026: H1 AUSE(Cue head context) > AUSE(Image-only head) on SimCol II+III; H2 the same for Local cues rf5. Written before SimCol inference.
