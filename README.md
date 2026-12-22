@@ -61,7 +61,7 @@ Monocular depth foundation models are increasingly applied to endoscopy, but the
 The frozen model returns affine-invariant inverse depth $d$. For each frame, a scale $s$ and shift $t$ are fitted by least squares against the reference inverse depth $y$ on the valid pixels $\Omega$ (4-px border removed), and the target is the clipped log error:
 
 $$
-(s,t)=\arg\min_{s,t}\sum_{i\in\Omega}\left(s\,d_i+t-y_i\right)^2,\qquad q=s\,d+t,\qquad e_i=\min\left(\left|\log q_i-\log y_i\right|,\,2\right).
+(s,t)=\arg\min_{s,t}\sum_{i\in\Omega}\left(s\;d_i+t-y_i\right)^2,\qquad q=s\;d+t,\qquad e_i=\min\left(\left|\log q_i-\log y_i\right|,\ 2\right).
 $$
 
 Reference depth is used only to build this training target and for evaluation. The head never receives it.
@@ -83,7 +83,7 @@ $$
 | | incidence cosine | $\mathbf n\cdot(-\hat{\mathbf X})$ | grazing view of the wall |
 | | normal variation | $\mathrm{clip}(10B_5[\tfrac13\sum_j\lvert\nabla n_j\rvert],0,5)$ | surface curvature and noise |
 | **Virtual-light stimulus** | $s_x,\ s_y,\ s_z$ | shading response of the predicted surface to a lamp moved by $\pm\varepsilon\mathbf e_k$ (below) | how the implied shading reacts to the geometry |
-| **Photometric** | shading residual | $\rho=\mathrm{clip}(\log\frac{a}{\mathrm{med}\,a}-\log\frac{S_0}{\mathrm{med}\,S_0},\pm5)$, $a=\max(L^{2.2},10^{-4})$ | disagreement between image and predicted shading |
+| **Photometric** | shading residual | $\rho=\mathrm{clip}(\log\frac{a}{\mathrm{med}\;a}-\log\frac{S_0}{\mathrm{med}\;S_0},\pm5)$, $a=\max(L^{2.2},10^{-4})$ | disagreement between image and predicted shading |
 | | residual detail | $\mathrm{clip}(\rho-B_{31}[\rho],\pm5)$ | local part of that disagreement |
 | | local contrast | $\mathrm{clip}(\mathrm{std}_9L/(\mu_9L+0.05),0,3)$ | texture and specular structure |
 | | saturated, dark | $[L>0.95]$, $[L<0.08]$ | clipped highlights and shadows |
@@ -99,10 +99,10 @@ $$
 S(\boldsymbol\ell)_i=\frac{\max\left(\mathbf n_i\cdot\frac{\boldsymbol\ell-\mathbf X_i}{\lVert\boldsymbol\ell-\mathbf X_i\rVert},\;0.05\right)}{\lVert\boldsymbol\ell-\mathbf X_i\rVert^{2}},\qquad S_0=S(\mathbf 0).
 $$
 
-For each axis $k$ the lamp is displaced by $\pm\varepsilon\mathbf e_k$ with $\varepsilon=0.1\,\mathrm{med}\,z$, and
+For each axis $k$ the lamp is displaced by $\pm\varepsilon\mathbf e_k$ with $\varepsilon=0.1\;\mathrm{med}\;z$, and
 
 $$
-R^{\pm}_k=\frac{S(\pm\varepsilon\mathbf e_k)}{S_0},\qquad r^{\pm}_k=\log\mathrm{clip}\left(\frac{R^{\pm}_k}{\mathrm{med}\,R^{\pm}_k},\tfrac13,3\right),\qquad s_k=\tfrac12\left(r^{+}_k-r^{-}_k\right),
+R^{\pm}_k=\frac{S(\pm\varepsilon\mathbf e_k)}{S_0},\qquad r^{\pm}_k=\log\mathrm{clip}\left(\frac{R^{\pm}_k}{\mathrm{med}\;R^{\pm}_k},\tfrac13,3\right),\qquad s_k=\tfrac12\left(r^{+}_k-r^{-}_k\right),
 $$
 
 using $\lvert s_x\rvert$, $\lvert s_y\rvert$ (mirror-invariant) and signed $s_z$. To first order, $s_k$ is a directional derivative of log-shading with respect to the light position, so it depends on the local orientation and distance of the predicted surface, which is where a wrong depth gives an implausible shading response. It is computed analytically on the predicted surface: no image is rendered and the depth model is not run again.
@@ -119,7 +119,7 @@ Inputs are standardised with the channel mean and SD of up to 256 training frame
 ### 4. Objective and training
 
 $$
-\mathcal L=\mathrm{SmoothL1}\left(o,\;\log(e+0.01)\right)\;+\;\lambda\,\frac1P\sum_{(i,j)}\mathrm{softplus}\left(-(o_i-o_j)\,\mathrm{sgn}(e_i-e_j)\right),\qquad \lambda=0.5,\quad P=4096 .
+\mathcal L=\mathrm{SmoothL1}\left(o,\;\log(e+0.01)\right)\;+\;\lambda\;\frac1P\sum_{(i,j)}\mathrm{softplus}\left(-(o_i-o_j)\;\mathrm{sgn}(e_i-e_j)\right),\qquad \lambda=0.5,\quad P=4096 .
 $$
 
 AdamW (lr 2×10⁻³, weight decay 10⁻², cosine decay), 20 epochs, 16 frames per batch, gradient clipping at 5, horizontal mirroring (p = 0.5), seeds 0, 1 and 2; the checkpoint with the lowest AUSE on every third T2 frame is kept. The depth model stays frozen throughout.
