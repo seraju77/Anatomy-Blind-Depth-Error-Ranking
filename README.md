@@ -4,7 +4,7 @@
 
 ### Pixel-wise error ranking from anatomy-blind geometry and lighting cues
 
-**Md Serajun Nabi** · **Marran Al Qwaid** · **Hezerul Bin Abdul Karim**
+**Md Serajun Nabi** 
 
 [![Manuscript](https://img.shields.io/badge/manuscript-under%20review-orange)](#citation)
 [![Python](https://img.shields.io/badge/python-3.10%2B-blue)](requirements.txt)
